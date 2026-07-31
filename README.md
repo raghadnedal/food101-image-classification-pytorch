@@ -241,6 +241,8 @@ food101-image-classification-pytorch/
 ├── food101_classification_pytorch_new.ipynb
 ├── .gitignore
 └── README.md
+```
+
 
 ## Author
 Developed as an advanced learning and portfolio project focused on computer vision, deep learning, and production-oriented machine learning engineering.
