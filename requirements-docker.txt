@@ -1,0 +1,12 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+torch==2.13.0
+torchvision==0.28.0
+
+pillow==11.3.0
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+python-multipart
+python-dotenv

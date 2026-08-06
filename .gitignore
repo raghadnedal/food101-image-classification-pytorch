@@ -22,3 +22,9 @@ venv/
 
 # Environment variables
 .env
+
+# Training checkpoints and generated results
+models/convnext_tiny/
+models/efficientnet_b0/
+models/efficientnet_b2/
+results/
