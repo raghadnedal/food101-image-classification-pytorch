@@ -33,7 +33,24 @@ Evaluation goes beyond aggregate accuracy. The project produces macro and weight
 - **Testing:** Pytest coverage for preprocessing, model loading, prediction output, API metadata, readiness, and valid/invalid uploads.
 - **Docker:** CPU-oriented Python 3.12 image that serves the API with Uvicorn.
 - **Git LFS:** the deployment checkpoint is versioned through LFS rather than regular Git storage.
-- **GitHub Actions:** tests run on pushes, pull requests, and manual dispatches after checking out LFS assets and installing the pinned environment.
+- **GitHub Actions:** CI is configured to run tests on pushes, pull requests, and manual dispatches after checking out LFS assets and installing the pinned environment.
+
+
+## Live Demo
+
+- **Web App:** https://food101-image-classification-pytorch-eqq9ztvuodbbpqnhil6qkh.streamlit.app
+- **API Documentation:** https://food101-image-classification-pytorch.onrender.com/docs
+- **API Health Check:** https://food101-image-classification-pytorch.onrender.com/health
+
+## Deployment
+
+The project is deployed using:
+
+- **FastAPI** for the inference API
+- **Docker** for containerization
+- **Render** for hosting the backend
+- **Streamlit Community Cloud** for hosting the frontend
+
 
 ## Project structure
 
